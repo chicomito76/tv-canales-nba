@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T01:16:34Z",
+  "lastUpdated": "2026-11-29T08:51:31Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1343,6 +1343,32 @@
     "20261129-MIN-SAC": {
       "status": "pending",
       "channels": []
+    },
+    "20261130-WAS-CHA": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261130-DEN-DET": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261130-OKC-BKN": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261130-LAL-HOU": {
+      "status": "confirmed",
+      "channels": [
+        "Disney+"
+      ]
+    },
+    "20261130-BOS-DAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261130-SAS-MIL": {
+      "status": "pending",
+      "channels": []
     }
   },
   "automation": {
@@ -1350,7 +1376,7 @@
     "window": "ayer-hoy-mañana Chile",
     "notes": [
       "NBA: se conserva calendario local (RuntimeError: CDN principal:HTTPError; CDN alternativo:HTTPError)",
-      "ESPN: 4 partidos identificados (HTML)",
+      "ESPN: 3 partidos identificados (HTML)",
       "Movistar/DAZN: 2 coincidencias de canal",
       "TNT/HBO Max: 0 partidos identificados (0 fuentes de cartelera)",
       "CDN: no se encontró una cartelera reciente verificable"
