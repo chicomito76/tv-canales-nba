@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T23:24:49Z",
+  "lastUpdated": "2026-12-01T16:06:25Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1402,6 +1402,46 @@
     "20261201-LAC-PHX": {
       "status": "pending",
       "channels": []
+    },
+    "20261202-UTA-GSW": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-MIN-POR": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-MEM-DET": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-DEN-PHI": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-CHA-BOS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-ORL-DAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-NYK-MIL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-LAL-NOP": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-BKN-OKC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261202-SAC-PHX": {
+      "status": "pending",
+      "channels": []
     }
   },
   "automation": {
@@ -1409,8 +1449,8 @@
     "window": "ayer-hoy-mañana Chile",
     "notes": [
       "NBA: se conserva calendario local (RuntimeError: CDN principal:HTTPError; CDN alternativo:HTTPError)",
-      "ESPN: 5 partidos identificados (HTML)",
-      "Movistar/DAZN: 1 coincidencias de canal",
+      "ESPN: 3 partidos identificados (HTML)",
+      "Movistar/DAZN: 0 coincidencias de canal",
       "TNT/HBO Max: 0 partidos identificados (0 fuentes de cartelera)",
       "CDN: no se encontró una cartelera reciente verificable"
     ]
