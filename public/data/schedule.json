@@ -2545,6 +2545,22 @@
       "homeCode": "OKC"
     },
     {
+      "id": "20261202-IND-ATL",
+      "utc": "2026-12-03T01:00:00Z",
+      "away": "Indiana Pacers",
+      "home": "Atlanta Hawks",
+      "awayCode": "IND",
+      "homeCode": "ATL"
+    },
+    {
+      "id": "20261202-TOR-SAS",
+      "utc": "2026-12-03T01:00:00Z",
+      "away": "Toronto Raptors",
+      "home": "San Antonio Spurs",
+      "awayCode": "TOR",
+      "homeCode": "SAS"
+    },
+    {
       "id": "20261202-SAC-PHX",
       "utc": "2026-12-03T02:00:00Z",
       "away": "Sacramento Kings",
@@ -2559,14 +2575,6 @@
       "home": "LA Clippers",
       "awayCode": "MIN",
       "homeCode": "LAC"
-    },
-    {
-      "id": "20261203-IND-ATL",
-      "utc": "2026-12-04T00:00:00Z",
-      "away": "Indiana Pacers",
-      "home": "Atlanta Hawks",
-      "awayCode": "IND",
-      "homeCode": "ATL"
     },
     {
       "id": "20261203-WAS-MIA",
@@ -2585,20 +2593,252 @@
       "homeCode": "CHI"
     },
     {
-      "id": "20261203-TOR-SAS",
-      "utc": "2026-12-04T01:00:00Z",
-      "away": "Toronto Raptors",
-      "home": "San Antonio Spurs",
-      "awayCode": "TOR",
-      "homeCode": "SAS"
-    },
-    {
       "id": "20261204-UTA-POR",
       "utc": "2026-12-04T03:00:00Z",
       "away": "Utah Jazz",
       "home": "Portland Trail Blazers",
       "awayCode": "UTA",
       "homeCode": "POR"
+    },
+    {
+      "id": "20261204-PHI-ATL",
+      "utc": "2026-12-05T00:00:00Z",
+      "away": "Philadelphia 76ers",
+      "home": "Atlanta Hawks",
+      "awayCode": "PHI",
+      "homeCode": "ATL"
+    },
+    {
+      "id": "20261204-SAS-DAL",
+      "utc": "2026-12-05T02:30:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Dallas Mavericks",
+      "awayCode": "SAS",
+      "homeCode": "DAL"
+    },
+    {
+      "id": "20261205-BOS-DET",
+      "utc": "2026-12-06T00:30:00Z",
+      "away": "Boston Celtics",
+      "home": "Detroit Pistons",
+      "awayCode": "BOS",
+      "homeCode": "DET"
+    },
+    {
+      "id": "20261206-MEM-POR",
+      "utc": "2026-12-06T03:00:00Z",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "awayCode": "MEM",
+      "homeCode": "POR"
+    },
+    {
+      "id": "20261206-PHX-HOU",
+      "utc": "2026-12-06T20:30:00Z",
+      "away": "Phoenix Suns",
+      "home": "Houston Rockets",
+      "awayCode": "PHX",
+      "homeCode": "HOU"
+    },
+    {
+      "id": "20261206-MIL-UTA",
+      "utc": "2026-12-06T22:00:00Z",
+      "away": "Milwaukee Bucks",
+      "home": "Utah Jazz",
+      "awayCode": "MIL",
+      "homeCode": "UTA"
+    },
+    {
+      "id": "20261206-ORL-CLE",
+      "utc": "2026-12-06T23:00:00Z",
+      "away": "Orlando Magic",
+      "home": "Cleveland Cavaliers",
+      "awayCode": "ORL",
+      "homeCode": "CLE"
+    },
+    {
+      "id": "20261206-WAS-NYK",
+      "utc": "2026-12-06T23:00:00Z",
+      "away": "Washington Wizards",
+      "home": "New York Knicks",
+      "awayCode": "WAS",
+      "homeCode": "NYK"
+    },
+    {
+      "id": "20261206-LAC-MIN",
+      "utc": "2026-12-07T00:00:00Z",
+      "away": "LA Clippers",
+      "home": "Minnesota Timberwolves",
+      "awayCode": "LAC",
+      "homeCode": "MIN"
+    },
+    {
+      "id": "20261206-LAL-OKC",
+      "utc": "2026-12-07T00:00:00Z",
+      "away": "Los Angeles Lakers",
+      "home": "Oklahoma City Thunder",
+      "awayCode": "LAL",
+      "homeCode": "OKC"
+    },
+    {
+      "id": "20261206-SAC-DEN",
+      "utc": "2026-12-07T02:00:00Z",
+      "away": "Sacramento Kings",
+      "home": "Denver Nuggets",
+      "awayCode": "SAC",
+      "homeCode": "DEN"
+    },
+    {
+      "id": "20261207-MIA-IND",
+      "utc": "2026-12-08T00:00:00Z",
+      "away": "Miami Heat",
+      "home": "Indiana Pacers",
+      "awayCode": "MIA",
+      "homeCode": "IND"
+    },
+    {
+      "id": "20261207-CHA-TOR",
+      "utc": "2026-12-08T00:30:00Z",
+      "away": "Charlotte Hornets",
+      "home": "Toronto Raptors",
+      "awayCode": "CHA",
+      "homeCode": "TOR"
+    },
+    {
+      "id": "20261207-BKN-CHI",
+      "utc": "2026-12-08T01:00:00Z",
+      "away": "Brooklyn Nets",
+      "home": "Chicago Bulls",
+      "awayCode": "BKN",
+      "homeCode": "CHI"
+    },
+    {
+      "id": "20261207-GSW-NOP",
+      "utc": "2026-12-08T01:00:00Z",
+      "away": "Golden State Warriors",
+      "home": "New Orleans Pelicans",
+      "awayCode": "GSW",
+      "homeCode": "NOP"
+    },
+    {
+      "id": "20261208-BOS-ATL",
+      "utc": "2026-12-09T00:00:00Z",
+      "away": "Boston Celtics",
+      "home": "Atlanta Hawks",
+      "awayCode": "BOS",
+      "homeCode": "ATL"
+    },
+    {
+      "id": "20261208-SAS-MEM",
+      "utc": "2026-12-09T02:30:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "awayCode": "SAS",
+      "homeCode": "MEM"
+    },
+    {
+      "id": "20261210-NYK-CHA",
+      "utc": "2026-12-11T00:00:00Z",
+      "away": "New York Knicks",
+      "home": "Charlotte Hornets",
+      "awayCode": "NYK",
+      "homeCode": "CHA"
+    },
+    {
+      "id": "20261210-CHI-ORL",
+      "utc": "2026-12-11T00:00:00Z",
+      "away": "Chicago Bulls",
+      "home": "Orlando Magic",
+      "awayCode": "CHI",
+      "homeCode": "ORL"
+    },
+    {
+      "id": "20261210-IND-WAS",
+      "utc": "2026-12-11T00:00:00Z",
+      "away": "Indiana Pacers",
+      "home": "Washington Wizards",
+      "awayCode": "IND",
+      "homeCode": "WAS"
+    },
+    {
+      "id": "20261210-DET-PHI",
+      "utc": "2026-12-11T00:00:00Z",
+      "away": "Detroit Pistons",
+      "home": "Philadelphia 76ers",
+      "awayCode": "DET",
+      "homeCode": "PHI"
+    },
+    {
+      "id": "20261210-NOP-BKN",
+      "utc": "2026-12-11T00:30:00Z",
+      "away": "New Orleans Pelicans",
+      "home": "Brooklyn Nets",
+      "awayCode": "NOP",
+      "homeCode": "BKN"
+    },
+    {
+      "id": "20261210-CLE-MIA",
+      "utc": "2026-12-11T00:30:00Z",
+      "away": "Cleveland Cavaliers",
+      "home": "Miami Heat",
+      "awayCode": "CLE",
+      "homeCode": "MIA"
+    },
+    {
+      "id": "20261210-TOR-MIL",
+      "utc": "2026-12-11T01:00:00Z",
+      "away": "Toronto Raptors",
+      "home": "Milwaukee Bucks",
+      "awayCode": "TOR",
+      "homeCode": "MIL"
+    },
+    {
+      "id": "20261210-POR-DAL",
+      "utc": "2026-12-11T01:00:00Z",
+      "away": "Portland Trail Blazers",
+      "home": "Dallas Mavericks",
+      "awayCode": "POR",
+      "homeCode": "DAL"
+    },
+    {
+      "id": "20261210-OKC-PHX",
+      "utc": "2026-12-11T02:00:00Z",
+      "away": "Oklahoma City Thunder",
+      "home": "Phoenix Suns",
+      "awayCode": "OKC",
+      "homeCode": "PHX"
+    },
+    {
+      "id": "20261211-DEN-GSW",
+      "utc": "2026-12-11T03:00:00Z",
+      "away": "Denver Nuggets",
+      "home": "Golden State Warriors",
+      "awayCode": "DEN",
+      "homeCode": "GSW"
+    },
+    {
+      "id": "20261211-UTA-LAL",
+      "utc": "2026-12-11T03:00:00Z",
+      "away": "Utah Jazz",
+      "home": "Los Angeles Lakers",
+      "awayCode": "UTA",
+      "homeCode": "LAL"
+    },
+    {
+      "id": "20261211-MIN-SAC",
+      "utc": "2026-12-11T03:00:00Z",
+      "away": "Minnesota Timberwolves",
+      "home": "Sacramento Kings",
+      "awayCode": "MIN",
+      "homeCode": "SAC"
+    },
+    {
+      "id": "20261211-HOU-LAC",
+      "utc": "2026-12-11T03:30:00Z",
+      "away": "Houston Rockets",
+      "home": "LA Clippers",
+      "awayCode": "HOU",
+      "homeCode": "LAC"
     },
     {
       "id": "20261212-MIL-MEM",
