@@ -3193,20 +3193,20 @@
       "homeCode": "CHA"
     },
     {
-      "id": "20261218-LAC-MIA",
-      "utc": "2026-12-19T00:00:00Z",
-      "away": "LA Clippers",
-      "home": "Miami Heat",
-      "awayCode": "LAC",
-      "homeCode": "MIA"
-    },
-    {
       "id": "20261218-NYK-WAS",
       "utc": "2026-12-19T00:00:00Z",
       "away": "New York Knicks",
       "home": "Washington Wizards",
       "awayCode": "NYK",
       "homeCode": "WAS"
+    },
+    {
+      "id": "20261218-GSW-TOR",
+      "utc": "2026-12-19T00:00:00Z",
+      "away": "Golden State Warriors",
+      "home": "Toronto Raptors",
+      "awayCode": "GSW",
+      "homeCode": "TOR"
     },
     {
       "id": "20261218-UTA-BOS",
@@ -3233,12 +3233,12 @@
       "homeCode": "DET"
     },
     {
-      "id": "20261218-GSW-TOR",
-      "utc": "2026-12-19T00:30:00Z",
-      "away": "Golden State Warriors",
-      "home": "Toronto Raptors",
-      "awayCode": "GSW",
-      "homeCode": "TOR"
+      "id": "20261218-LAC-MIA",
+      "utc": "2026-12-19T01:00:00Z",
+      "away": "LA Clippers",
+      "home": "Miami Heat",
+      "awayCode": "LAC",
+      "homeCode": "MIA"
     },
     {
       "id": "20261218-HOU-MEM",
