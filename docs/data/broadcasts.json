@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:45:11Z",
+  "lastUpdated": "2026-12-14T07:55:25Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1616,6 +1616,17 @@
     "20261214-MIN-UTA": {
       "status": "pending",
       "channels": []
+    },
+    "20261215-NOP-LAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261215-SAS-CLE": {
+      "status": "confirmed",
+      "channels": [
+        "ESPN",
+        "Disney+"
+      ]
     }
   },
   "automation": {
