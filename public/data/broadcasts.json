@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T00:41:23Z",
+  "lastUpdated": "2026-12-18T06:36:29Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1753,6 +1753,25 @@
     "20261218-CHI-SAS": {
       "status": "pending",
       "channels": []
+    },
+    "20261219-POR-CHA": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261219-ORL-ATL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261219-CHI-DAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261219-LAL-DEN": {
+      "status": "confirmed",
+      "channels": [
+        "Disney+",
+        "DAZN Baloncesto"
+      ]
     }
   },
   "automation": {
