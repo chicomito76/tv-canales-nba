@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T02:11:44Z",
+  "lastUpdated": "2026-12-19T07:56:12Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1772,6 +1772,49 @@
         "Disney+",
         "DAZN Baloncesto"
       ]
+    },
+    "20261220-WAS-BKN": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-HOU-TOR": {
+      "status": "confirmed",
+      "channels": [
+        "DAZN Baloncesto 3"
+      ]
+    },
+    "20261220-PHX-MEM": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-UTA-CLE": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-SAC-MIA": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-OKC-ATL": {
+      "status": "confirmed",
+      "channels": [
+        "ESPN"
+      ]
+    },
+    "20261220-SAS-NOP": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-DET-BOS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261220-GSW-MIL": {
+      "status": "confirmed",
+      "channels": [
+        "ESPN",
+        "Disney+"
+      ]
     }
   },
   "automation": {
@@ -1779,8 +1822,8 @@
     "window": "ayer-hoy-mañana Chile",
     "notes": [
       "NBA: calendario oficial CDN principal (1228 partidos)",
-      "ESPN: 3 partidos identificados (HTML)",
-      "Movistar/DAZN: 1 coincidencias de canal",
+      "ESPN: 5 partidos identificados (HTML)",
+      "Movistar/DAZN: 2 coincidencias de canal",
       "TNT/HBO Max: 0 partidos identificados (0 fuentes de cartelera)",
       "CDN: no se encontró una cartelera reciente verificable"
     ]
