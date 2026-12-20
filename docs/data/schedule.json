@@ -4761,20 +4761,20 @@
       "homeCode": "UTA"
     },
     {
-      "id": "20270113-ORL-POR",
-      "utc": "2027-01-13T03:00:00Z",
-      "away": "Orlando Magic",
-      "home": "Portland Trail Blazers",
-      "awayCode": "ORL",
-      "homeCode": "POR"
-    },
-    {
       "id": "20270113-SAC-GSW",
-      "utc": "2027-01-13T04:00:00Z",
+      "utc": "2027-01-13T03:00:00Z",
       "away": "Sacramento Kings",
       "home": "Golden State Warriors",
       "awayCode": "SAC",
       "homeCode": "GSW"
+    },
+    {
+      "id": "20270113-ORL-POR",
+      "utc": "2027-01-13T04:00:00Z",
+      "away": "Orlando Magic",
+      "home": "Portland Trail Blazers",
+      "awayCode": "ORL",
+      "homeCode": "POR"
     },
     {
       "id": "20270113-CLE-ATL",
