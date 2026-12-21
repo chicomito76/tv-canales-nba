@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T02:06:13Z",
+  "lastUpdated": "2026-12-21T08:55:41Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1854,6 +1854,22 @@
     "20261221-MIL-SAS": {
       "status": "pending",
       "channels": []
+    },
+    "20261222-IND-LAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261222-DEN-LAC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261222-TOR-WAS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261222-DET-OKC": {
+      "status": "pending",
+      "channels": []
     }
   },
   "automation": {
@@ -1861,8 +1877,8 @@
     "window": "ayer-hoy-mañana Chile",
     "notes": [
       "NBA: calendario oficial CDN principal (1228 partidos)",
-      "ESPN: 4 partidos identificados (HTML)",
-      "Movistar/DAZN: 2 coincidencias de canal",
+      "ESPN: 3 partidos identificados (HTML)",
+      "Movistar/DAZN: 1 coincidencias de canal",
       "TNT/HBO Max: 0 partidos identificados (0 fuentes de cartelera)",
       "CDN: no se encontró una cartelera reciente verificable"
     ]
