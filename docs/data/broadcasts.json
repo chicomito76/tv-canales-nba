@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T01:26:17Z",
+  "lastUpdated": "2026-12-22T08:55:12Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1870,6 +1870,63 @@
     "20261222-DET-OKC": {
       "status": "pending",
       "channels": []
+    },
+    "20261223-DAL-GSW": {
+      "status": "confirmed",
+      "channels": [
+        "Disney+",
+        "DAZN Baloncesto"
+      ]
+    },
+    "20261223-DET-ATL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-CHA-ORL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-CLE-WAS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-POR-BOS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-SAS-BKN": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-CHI-MIA": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-UTA-NYK": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-HOU-PHI": {
+      "status": "confirmed",
+      "channels": [
+        "Prime Video"
+      ]
+    },
+    "20261223-TOR-MEM": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-MIN-MIL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-OKC-NOP": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261223-IND-PHX": {
+      "status": "pending",
+      "channels": []
     }
   },
   "automation": {
@@ -1877,7 +1934,7 @@
     "window": "ayer-hoy-mañana Chile",
     "notes": [
       "NBA: calendario oficial CDN principal (1228 partidos)",
-      "ESPN: 3 partidos identificados (HTML)",
+      "ESPN: 2 partidos identificados (HTML)",
       "Movistar/DAZN: 1 coincidencias de canal",
       "TNT/HBO Max: 0 partidos identificados (0 fuentes de cartelera)",
       "CDN: no se encontró una cartelera reciente verificable"
