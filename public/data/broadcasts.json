@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T02:21:41Z",
+  "lastUpdated": "2026-12-23T10:01:10Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -1925,6 +1925,21 @@
       "channels": []
     },
     "20261223-IND-PHX": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261224-DEN-LAL": {
+      "status": "confirmed",
+      "channels": [
+        "Prime Video",
+        "Disney+"
+      ]
+    },
+    "20261224-DAL-SAC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261224-GSW-LAC": {
       "status": "pending",
       "channels": []
     }
