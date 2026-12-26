@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T22:56:06Z",
+  "lastUpdated": "2026-12-26T03:01:23Z",
   "games": {
     "20261021-MIL-WAS": {
       "status": "pending",
@@ -2001,6 +2001,61 @@
       "channels": []
     },
     "20261226-PHX-DAL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-MEM-LAC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-OKC-HOU": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-WAS-CLE": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-CHA-MIA": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-BKN-NYK": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-MIL-ORL": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-UTA-SAC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-POR-DET": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-ATL-SAS": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-IND-DEN": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-MIN-GSW": {
+      "status": "confirmed",
+      "channels": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    "20261227-PHI-LAC": {
+      "status": "pending",
+      "channels": []
+    },
+    "20261227-MEM-LAL": {
       "status": "pending",
       "channels": []
     }
